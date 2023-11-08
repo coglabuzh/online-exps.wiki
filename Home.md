@@ -22,7 +22,7 @@ import { colorPicker, coloredGraphic } from "@coglabuzh/webpsy.js";
 
 Currently, the library is comprised of three categories:
 
-### Simuli functions
+### [[Stimuli functions | Stimuli functions]]
 
 These are functions that return HTML as a string. They can be used in any jsPsych trial that has a `stimulus` field. 
 
