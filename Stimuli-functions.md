@@ -22,16 +22,16 @@ Generates a number of squares laid out in a circle. Text or HTML can be placed i
 
 #### Colored Graphic
 
-![Screenshot of stimulus](https://github.com/coglabuzh/online-exps/blob/main/doc_assets/image-3.png)
+![Screenshot of stimulus](https://github.com/coglabuzh/online-exps/blob/dev/doc_assets/image-3.png)
 
 Takes a link to an svg file (in the `assets` folder of the experiment) and a color, then displays the SVG file in the specified color. The black areas of the original SVG file get colored in the specified color, e.g. this file is the source file of the screenshot above:
 
-![Source SVG file](https://github.com/coglabuzh/online-exps/blob/main/doc_assets/image-1.png)
+![Source SVG file](https://github.com/coglabuzh/online-exps/blob/dev/doc_assets/image-1.png)
 
 The stimulus can change color according to the `listenLocation`.
 
 #### Color Picker
 
-![Screenshot of stimulus](https://github.com/coglabuzh/online-exps/blob/main/doc_assets/image-2.png)
+![Screenshot of stimulus](https://github.com/coglabuzh/online-exps/blob/dev/doc_assets/image-2.png)
 
 Generates a color picker. The user can select any color through clicking on a certain position of the color wheel. An HTML string can be provided that should be rendered in the center of the color wheel can be provided. In the screenshot above, it is the Colored Graphic stimulus. The chosen color is written to `window.color_picker__result`.
