@@ -6,8 +6,8 @@
 ## [[4. Examples | Examples]]
 
 <details>
-<summary>[[2. Basic functions | Basic functions]]</summary>
+# <summary>[[2. Basic functions | Basic functions]]</summary>
 
-[[1. Attention check | Attention check]]
+  ## [[1. Attention check | Attention check]]
 
 </details>
