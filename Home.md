@@ -25,7 +25,8 @@ The `/examples` folder contains example experiments that use the library functio
 1. On the GitHub website, navigate to the folder that contains the experiment.
 2. Copy the contents of the address bar to copy the current url. (Example: https://github.com/coglabuzh/online-exps/tree/main/examples/wm-ltm-test)
 3. Go to [DownGit](https://minhaskamal.github.io/DownGit/#/home) and paste the url there. Click "Download".
-4. The experiment is now downloaded as a ZIP file. Unpack it and modify it!
+4. The experiment is now downloaded as a ZIP file. Unpack it, then open it in your editor.
+5. Run `npm install` and then `npm run dev` to install all necessary dependencies and run the experiment in your browser.
 
 ## Structure
 
