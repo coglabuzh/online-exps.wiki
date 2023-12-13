@@ -18,6 +18,15 @@ First, create an experiment. The best way to do this is to clone the coglabuzh/j
 ```typescript
 import { colorPicker, coloredGraphic } from "@coglabuzh/webpsy.js";
 ```
+
+## Examples
+The `/examples` folder contains example experiments that use the library functions and act as a starting point to develop your own experiments. Here's how to use them to create your own experiment:
+
+1. On the GitHub website, navigate to the folder that contains the experiment.
+2. Copy the contents of the address bar to copy the current url. (Example: https://github.com/coglabuzh/online-exps/tree/main/examples/wm-ltm-test)
+3. Go to [DownGit](https://minhaskamal.github.io/DownGit/#/home) and paste the url there. Click "Download".
+4. The experiment is now downloaded as a ZIP file. Unpack it and modify it!
+
 ## Structure
 
 Currently, the library is comprised of three categories:
